@@ -23,7 +23,6 @@
                 <li><a href="#page1" onclick="toggleMobileMenu()">Home</a></li>
                 <li><a href="#page2" onclick="toggleMobileMenu()">Testimonials</a></li>
                 <li><a href="#page3" onclick="toggleMobileMenu()">Success</a></li>
-                <li><a href="#page4" onclick="toggleMobileMenu()">Community</a></li>
                 <li><a href="#" onclick="openModal('termsModal')">Terms & Conditions</a></li>
                 <li><a href="#" onclick="openModal('privacyModal')">Privacy Policy</a></li>
                 <li><a href="#" onclick="openModal('refundModal')">Refund Policy</a></li>
@@ -32,31 +31,16 @@
         </nav>
     </header>
 
-    <section id="page1" class="full-page hero-section" style="min-height: auto !important; height: auto !important; padding-bottom: 30px !important;">
+    <section id="page1" class="full-page hero-section" style="min-height: auto !important; height: auto !important; padding-bottom: 20px !important;">
         <div class="hero-content" style="margin-bottom: 0 !important; padding-bottom: 0 !important;">
             <h1>Welcome to GymSober Family</h1>
-            <p class="hero-text">
+            <p class="hero-text" style="margin-bottom: 0 !important;">
                 At gymsober, we’re dedicated to helping fitspiration and health conscious peoples get the recognition they deserve. Our mission is to connect your work with the right audience through professional, reliable, and impactful promotion. We focus on growing your fitness journey and building a genuine community of engaged followers. Join us today and see how gymsober can help your profile reach the world.
             </p>
-            <button class="apply-feature-main-btn" style="margin-bottom: 10px !important;" onclick="openModal('applyModal')">
-                DM FOR FEATURE
-            </button>
         </div>
-
-        <!-- INSTAGRAM HIGHLIGHTS BUTTON START -->
-        <div class="gs-highlights-wrapper">
-          <div class="gs-highlight-item" onclick="openGsStory(0)">
-            <div class="gs-highlight-ring">
-              <img src="cover1.png" alt="Client Growth">
-            </div>
-            <span class="gs-highlight-title">GROWTH</span>
-            <p class="gs-highlight-subtitle">Click here to see our clients’ growth results!</p>
-          </div>
-        </div>
-        <!-- INSTAGRAM HIGHLIGHTS BUTTON END -->
     </section>
 
-    <section id="page2" style="position: relative !important; display: block !important; width: 100% !important; margin-top: 10px !important; padding: 20px 20px 0 20px !important; box-sizing: border-box !important; clear: both !important; background: transparent !important;">
+    <section id="page2" style="position: relative !important; display: block !important; width: 100% !important; margin-top: 0 !important; padding: 15px 20px 0 20px !important; box-sizing: border-box !important; clear: both !important; background: transparent !important;">
         <div style="width: 100% !important; text-align: center !important; margin-bottom: 20px !important; display: block !important;">
             <h2 style="font-size: 34px !important; color: #111111 !important; font-weight: 900 !important; margin: 0 0 12px 0 !important; display: block !important; text-transform: uppercase !important; letter-spacing: 1px !important;">Testimonials</h2>
             <p style="font-size: 18px !important; color: #444444 !important; font-weight: 700 !important; margin: 0 !important; display: block !important; line-height: 1.4 !important;">Hear from the fitness creators who scaled with us</p>
@@ -101,32 +85,7 @@
             </div>
         </div>
     </section>
-    <!-- Stats Section (Compact Spacing) -->
-    <section id="page4" class="stats-section" style="min-height: auto !important; height: auto !important; padding: 40px 20px 60px 20px !important; margin: 0 !important;">
-        <div class="stats-content">
-            <div class="insta-logo-box"><i class="fab fa-instagram"></i></div>
-            <div class="counter-number" style="color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;">5M+</div>
-            <h3 style="color: #ffffff !important; -webkit-text-fill-color: #ffffff !important;">Followers Network</h3>
-            <div class="divider"></div>
-            <a href="https://instagram.com" target="_blank" class="instagram-dm-btn">LET'S GROW TOGETHER</a>
-            <p class="footer-note" style="margin-top: 20px;">We love to promote fitness content</p>
-        </div>
-    </section>
-
-    <!-- 1. Apply For Feature Popup -->
-    <div id="applyModal" class="popup-box-overlay" onclick="closeModalOnOverlay(event)">
-        <div class="popup-box-inner-content">
-            <span class="popup-box-close-x" onclick="closeModal('applyModal')">&times;</span>
-            <h2 class="popup-box-main-title">DM for GymSober Feature</h2>
-            <ul class="popup-box-list-rules">
-                <li>Make sure your Instagram profile is public.</li>
-                <li>Once payment is done, share your best content with us. We will start promoting within 24 hours!</li>
-            </ul>
-            <a href="https://instagram.com" target="_blank" class="popup-box-action-button">CLICK HERE TO DM US ON INSTAGRAM</a>
-        </div>
-    </div>
-
-    <!-- 2. Terms & Conditions Popup -->
+    <!-- 1. Terms & Conditions Popup -->
     <div id="termsModal" class="popup-box-overlay" onclick="closeModalOnOverlay(event)">
         <div class="popup-box-inner-content">
             <span class="popup-box-close-x" onclick="closeModal('termsModal')">&times;</span>
@@ -136,7 +95,7 @@
                 <strong>• Acceptance of Terms:</strong>
                 <p>We want to ensure we are the perfect fit for your goals. If any of these terms do not align with your preferences, feel free to connect with our support team before moving forward.</p>
                 <strong>• Promotion Services:</strong>
-                <p>While our network has an incredible reach, real growth depends heavily on the unique quality and appeal of your content. For this reason, we focus on maximizing your organic exposure rather than promising fixed follower or engagement numbers.</p>
+                <p>While our network has an incredible reach, real growth depends heavily on the unique quality and appeal of your content. For this reason, we will keep promoting through posts and sharing your content until you achieve the promised results.</p>
                 <strong>• Account & Content Safety:</strong>
                 <p>You retain ownership of the fitness content you submit to us. However, by requesting a feature, you grant GymSober the right to share and showcase your content across our networks and parent channels.</p>
                 <strong>• Modifications:</strong>
@@ -145,7 +104,7 @@
         </div>
     </div>
 
-    <!-- 3. Privacy Policy Popup -->
+    <!-- 2. Privacy Policy Popup -->
     <div id="privacyModal" class="popup-box-overlay" onclick="closeModalOnOverlay(event)">
         <div class="popup-box-inner-content">
             <span class="popup-box-close-x" onclick="closeModal('privacyModal')">&times;</span>
@@ -164,7 +123,7 @@
         </div>
     </div>
 
-    <!-- 4. Refund Policy Popup -->
+    <!-- 3. Refund Policy Popup -->
     <div id="refundModal" class="popup-box-overlay" onclick="closeModalOnOverlay(event)">
         <div class="popup-box-inner-content">
             <span class="popup-box-close-x" onclick="closeModal('refundModal')">&times;</span>
@@ -179,7 +138,7 @@
         </div>
     </div>
 
-    <!-- 5. Contact Us Popup -->
+    <!-- 4. Contact Us Popup -->
     <div id="contactModal" class="popup-box-overlay" onclick="closeModalOnOverlay(event)">
         <div class="popup-box-inner-content">
             <span class="popup-box-close-x" onclick="closeModal('contactModal')">&times;</span>
@@ -193,7 +152,6 @@
             </div>
         </div>
     </div>
-
     <!-- ==================== JAVASCRIPT CONTROLLERS ==================== -->
     <script>
         function toggleMobileMenu() {
@@ -227,360 +185,6 @@
                 event.target.classList.remove('active');
             }
         }
-    </script>
-     <!-- ==================== FULLSCREEN STORY POPUP ==================== -->
-    <div class="gs-story-modal" id="gsStoryModal">
-      <div class="gs-story-box">
-        <div class="gs-top-shadow"></div>
-        
-        <div class="gs-progress-bars" id="gsProgressBars"></div>
-        <div class="gs-story-header">
-          <div class="gs-story-header-info">
-            <img src="cover1.png" alt="Growth">
-            <span>Client Growth</span>
-          </div>
-          <button class="gs-close-btn" onclick="closeGsStory()">&times;</button>
-        </div>
-        
-        <img class="gs-story-image" id="gsStoryImage" src="" alt="Client Screenshot">
-        
-        <!-- Clickable Client Follow Tag -->
-        <a class="gs-client-mention" id="gsClientMention" href="#" target="_blank" rel="noopener noreferrer"></a>
-        
-        <!-- Left / Right Tap Areas -->
-        <div class="gs-tap-left" onclick="prevGsSlide()"></div>
-        <div class="gs-tap-right" onclick="nextGsSlide()"></div>
-      </div>
-    </div>
-
-    <!-- ==================== HIGHLIGHTS & STORY CSS ==================== -->
-    <style>
-      .gs-highlights-wrapper {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        margin: 25px auto 0px auto !important;
-        padding: 0 15px;
-        text-align: center;
-      }
-
-      .gs-highlight-item {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        cursor: pointer;
-        max-width: 300px;
-      }
-
-      .gs-highlight-ring {
-        width: 125px;
-        height: 125px;
-        border-radius: 50%;
-        overflow: hidden;
-        box-shadow: 0 6px 20px rgba(255, 87, 34, 0.35);
-        transition: transform 0.25s ease;
-        background: #fff;
-      }
-
-      .gs-highlight-ring:hover {
-        transform: scale(1.06);
-      }
-
-      .gs-highlight-ring img {
-        width: 100% !important;
-        height: 100% !important;
-        object-fit: cover !important;
-        display: block !important;
-      }
-
-      .gs-highlight-title {
-        margin-top: 12px;
-        font-size: 16px;
-        font-weight: 800;
-        letter-spacing: 1.2px;
-        color: #222;
-      }
-
-      .gs-highlight-subtitle {
-        margin-top: 4px;
-        margin-bottom: 0;
-        font-size: 13px;
-        font-weight: 500;
-        color: #444;
-        line-height: 1.4;
-      }
-
-      .gs-story-modal {
-        display: none;
-        position: fixed;
-        top: 0; left: 0;
-        width: 100%; height: 100%;
-        background: rgba(0, 0, 0, 0.94);
-        z-index: 99999;
-        justify-content: center;
-        align-items: center;
-      }
-
-      .gs-story-box {
-        position: relative;
-        width: 94%;
-        max-width: 390px;
-        height: 86vh;
-        max-height: 700px;
-        background: #000;
-        border-radius: 16px;
-        overflow: hidden;
-        box-shadow: 0 10px 35px rgba(0,0,0,0.7);
-      }
-
-      .gs-top-shadow {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 95px;
-        background: linear-gradient(to bottom, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.45) 60%, transparent 100%);
-        z-index: 25;
-        pointer-events: none;
-      }
-
-      .gs-progress-bars {
-        position: absolute;
-        top: 12px; left: 10px; right: 10px;
-        display: flex;
-        gap: 4px;
-        z-index: 30;
-      }
-
-      .gs-progress-bg {
-        flex: 1;
-        height: 3.5px;
-        background: rgba(255, 255, 255, 0.4);
-        border-radius: 2px;
-        overflow: hidden;
-        box-shadow: 0 1px 3px rgba(0,0,0,0.5);
-      }
-
-      .gs-progress-fill {
-        height: 100%;
-        width: 0%;
-        background: #ffffff;
-      }
-
-      .gs-story-header {
-        position: absolute;
-        top: 22px; left: 14px; right: 14px;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        z-index: 30;
-        color: #ffffff;
-      }
-
-      .gs-story-header-info {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        font-weight: 700;
-        font-size: 14px;
-        text-shadow: 0 1px 4px rgba(0,0,0,0.8);
-      }
-
-      .gs-story-header-info img {
-        width: 32px !important;
-        height: 32px !important;
-        border-radius: 50%;
-        object-fit: cover;
-        border: 1.5px solid #fff;
-      }
-
-      .gs-close-btn {
-        background: rgba(0, 0, 0, 0.65);
-        border: 1px solid rgba(255, 255, 255, 0.35);
-        border-radius: 50%;
-        width: 34px;
-        height: 34px;
-        color: #ffffff !important;
-        font-size: 24px;
-        cursor: pointer;
-        line-height: 1;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 0;
-        z-index: 35;
-      }
-
-      .gs-story-image {
-        width: 100% !important;
-        height: 100% !important;
-        object-fit: contain !important;
-        background: #000;
-        pointer-events: none;
-        position: relative;
-        z-index: 10;
-      }
-
-      .gs-client-mention {
-        position: absolute;
-        transform: translate(-50%, -50%);
-        background: rgba(255, 255, 255, 0.94);
-        color: #111111 !important;
-        padding: 5px 12px;
-        border-radius: 16px;
-        text-decoration: none !important;
-        font-weight: 700;
-        font-size: 11px;
-        box-shadow: 0 3px 10px rgba(0,0,0,0.45);
-        z-index: 999 !important;
-        white-space: nowrap;
-        cursor: pointer;
-        pointer-events: auto !important;
-      }
-
-      .gs-tap-left, .gs-tap-right {
-        position: absolute;
-        top: 75px;
-        bottom: 95px;
-        z-index: 20;
-        cursor: pointer;
-      }
-      .gs-tap-left { left: 0; width: 35%; }
-      .gs-tap-right { right: 0; width: 65%; }
-    </style>
-
-    <!-- ==================== HIGHLIGHTS & STORY JAVASCRIPT ==================== -->
-    <script>
-      const gsStories = [
-  { 
-    image: "ss1.png", 
-    user: "whodatlucky", 
-    url: "https://www.instagram.com/whodatlucky/", 
-    top: "55%", 
-    left: "26%" 
-  },
-  { 
-    image: "ss2.png", 
-    user: "simplyty5", 
-    url: "https://www.instagram.com/simplyty5/", 
-    top: "86%", 
-    left: "50%" 
-  },
-  { 
-    image: "ss3.png", 
-    user: "adam_gbr_413", 
-    url: "https://www.instagram.com/adam_gbr_413/", 
-    top: "86%", 
-    left: "50%" 
-  },
-  { 
-    image: "ss4.png", 
-    user: "hurcbrinson89", 
-    url: "https://www.instagram.com/hurcbrinson89/", 
-    top: "86%", 
-    left: "50%" 
-  },
-  { 
-    image: "ss5.png", 
-    user: "authenticateyourself", 
-    url: "https://www.instagram.com/authenticateyourself/", 
-    top: "86%", 
-    left: "50%" 
-  },
-  { 
-    image: "ss6.png", 
-    user: "alexaaronlab", 
-    url: "https://www.instagram.com/alexaaronlab/", 
-    top: "86%", 
-    left: "50%" 
-  },
-  { 
-    image: "ss7.png", 
-    user: "chesney.peter", 
-    url: "https://www.instagram.com/chesney.peter/", 
-    top: "86%", 
-    left: "50%" 
-  },
-  { 
-    image: "ss8.png", 
-    user: "supersaiyannoel", 
-    url: "https://www.instagram.com/supersaiyannoel/", 
-    top: "86%", 
-    left: "50%" 
-  }
-];
-
-      let gsCurrent = 0;
-      let gsTimer;
-      const gsDuration = 5000;
-
-      function openGsStory(index) {
-        gsCurrent = index;
-        document.getElementById('gsStoryModal').style.display = 'flex';
-        renderGsStory();
-      }
-
-      function closeGsStory() {
-        document.getElementById('gsStoryModal').style.display = 'none';
-        clearTimeout(gsTimer);
-      }
-
-      function renderGsStory() {
-        clearTimeout(gsTimer);
-        const item = gsStories[gsCurrent];
-        document.getElementById('gsStoryImage').src = item.image;
-
-        const btn = document.getElementById('gsClientMention');
-
-btn.innerText = "@" + item.user + " ↗";
-btn.href = item.url;
-btn.target = "_blank";
-btn.rel = "noopener noreferrer";
-
-btn.style.top = item.top || "86%";
-btn.style.left = item.left || "50%";
-
-btn.onclick = null;
-btn.ontouchstart = null;
-
-        const bars = document.getElementById('gsProgressBars');
-        bars.innerHTML = '';
-        gsStories.forEach((_, idx) => {
-          const bg = document.createElement('div');
-          bg.className = 'gs-progress-bg';
-          const fill = document.createElement('div');
-          fill.className = 'gs-progress-fill';
-          if (idx < gsCurrent) {
-            fill.style.width = '100%';
-          } else if (idx === gsCurrent) {
-            fill.style.width = '0%';
-            setTimeout(() => {
-              fill.style.transition = `width ${gsDuration}ms linear`;
-              fill.style.width = '100%';
-            }, 50);
-          }
-          bg.appendChild(fill);
-          bars.appendChild(bg);
-        });
-
-        gsTimer = setTimeout(nextGsSlide, gsDuration);
-      }
-
-      function nextGsSlide() {
-        if (gsCurrent < gsStories.length - 1) {
-          gsCurrent++;
-          renderGsStory();
-        } else {
-          closeGsStory();
-        }
-      }
-
-      function prevGsSlide() {
-        if (gsCurrent > 0) {
-          gsCurrent--;
-          renderGsStory();
-        }
-      }
     </script>
 
 </body>
